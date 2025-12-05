@@ -46,3 +46,4 @@ const checkChars = (str, orig, repl) => {
         return ('Error')
     }
 }
+// :)
